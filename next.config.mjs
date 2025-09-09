@@ -1,5 +1,6 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  basePath: '/Terminal-Like-Portfolio',
   output: 'export',
   trailingSlash: true,
   skipTrailingSlashRedirect: true,
